@@ -1,6 +1,36 @@
-# NBU bot project
-## What can do this bot?
-### 1. Get info about actual currency on official NBU webpage
-### 2. Convert input amount of selected currency in UAH(Ukrainian hryvna)
-!["nbu_logo"](https://ubanks.com.ua/img/bank-logo/nbu-logo-2x.png)
-#### By K.Umanets
+# NBU Currency Bot
+
+A Telegram bot that shows official National Bank of Ukraine exchange rates and converts USD, EUR, CHF, JPY and GBP to hryvnia. The bot's interface is in Ukrainian.
+
+## Screenshots
+
+### Current rates
+
+### Currency conversion
+
+### Input validation
+
+## Features
+- Official rates from the NBU open API, cached for one hour
+- Currency conversion to UAH
+- Accepts both `99.50` and `99,50`
+- Handles invalid input and NBU outages
+
+## Tech stack
+Python, python-telegram-bot, httpx, unittest
+
+## Setup (Windows)
+Requires Python 3.10 or newer. Get a bot token from [@BotFather](https://t.me/BotFather).
+
+```
+py -m venv venv
+venv\Scripts\python -m pip install -r requirements.txt
+copy .env.example .env
+notepad .env
+venv\Scripts\python bot.py
+```
+
+## Tests
+```
+venv\Scripts\python -m unittest
+```
